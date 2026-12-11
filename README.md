@@ -19,11 +19,11 @@ This project demonstrates a complete python and MySql application. relational sc
 
 | Main menu | Report card |
 |---|---|
-| ![Main menu](docs/screenshots/main-menu.png.jpeg) | ![Report card](docs/screenshots/report-card.png.jpeg) |
+| ![Main menu](docs/screenshots/main-menu.jpeg) | ![Report card](docs/screenshots/report-card.jpeg) |
 
 | Dashboard | Course statistics |
 |---|---|
-| ![Dashboard](docs/screenshots/dashboard.png.jpeg) | ![Course statistics](docs/screenshots/course-stats.png.jpeg) |
+| ![Dashboard](docs/screenshots/dashboard.jpeg) | ![Course statistics](docs/screenshots/course-stats.jpeg) |
 
 ## ✨ Features
 
