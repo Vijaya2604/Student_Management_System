@@ -10,8 +10,7 @@ enrolments and marks. It includes secure staff login, credit-weighted report car
 statistics and CSV export.
 
 ## 🤝 How this project was built
-
-This project was built with the help of an AI assistant (Claude). I then ran it, read through every module, tested it against a real MySQL database and extended it myself. The sections "What I learned" and "My own additions" below describe my part.
+This project demonstrates a complete python and MySql application. relational schema design, secure login, input validation, SQL reporting and automated testing. it has been tested against real MySql database.   
 
 ## 📸 Screenshots
 
