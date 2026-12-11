@@ -11,9 +11,7 @@ statistics and CSV export.
 
 ## 🤝 How this project was built
 
-This project was built with the help of an AI assistant (Claude). I then ran it, read through every
-module, tested it against a real MySQL database and extended it myself. The sections
-"What I learned" and "My own additions" below describe my part.
+This project was built with the help of an AI assistant (Claude). I then ran it, read through every module, tested it against a real MySQL database and extended it myself. The sections "What I learned" and "My own additions" below describe my part.
 
 ## 📸 Screenshots
 
